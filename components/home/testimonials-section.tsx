@@ -105,7 +105,7 @@ export default function TestimonialsSection() {
                   </div>
                   <div className="text-center">
                     <h3 className="font-bold text-sm">{testimonial.name}</h3>
-                    <p className="text-gray-600 text-xs">{testimonial.role}</p>
+                    <p className="text-muted-foreground text-xs">{testimonial.role}</p>
                     <div className="flex justify-center text-secondary mt-1">
                       {[...Array(5)].map((_, i) => (
                         <Star
@@ -118,7 +118,7 @@ export default function TestimonialsSection() {
                   </div>
                 </div>
                 <div className="relative flex-grow">
-                  <blockquote className="text-gray-700 italic text-xs">{testimonial.quote.length > 70 ? `${testimonial.quote.substring(0, 70)}...` : testimonial.quote}</blockquote>
+                  <blockquote className="text-muted-foreground italic text-xs">{testimonial.quote.length > 70 ? `${testimonial.quote.substring(0, 70)}...` : testimonial.quote}</blockquote>
                 </div>
               </div>
             </div>
@@ -148,7 +148,7 @@ export default function TestimonialsSection() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg">{testimonial.name}</h3>
-                      <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      <p className="text-muted-foreground text-sm">{testimonial.role}</p>
                       <div className="flex text-secondary mt-1">
                         {[...Array(5)].map((_, i) => (
                           <Star
@@ -162,7 +162,7 @@ export default function TestimonialsSection() {
                   </div>
                   <div className="relative">
                     <div className="absolute -top-2 -left-2 text-5xl text-primary opacity-20">"</div>
-                    <blockquote className="text-gray-700 italic relative z-10 pl-4">{testimonial.quote}</blockquote>
+                    <blockquote className="text-muted-foreground italic relative z-10 pl-4">{testimonial.quote}</blockquote>
                     <div className="absolute -bottom-4 -right-2 text-5xl text-primary opacity-20">"</div>
                   </div>
                 </div>
@@ -173,7 +173,7 @@ export default function TestimonialsSection() {
 
         <button
           onClick={handlePrev}
-          className="absolute top-1/2 left-2 -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 hover:scale-110 active:scale-95 transition-all duration-300 z-20"
+          className="absolute top-1/2 left-2 -translate-y-1/2 bg-background rounded-full p-2 shadow-md hover:bg-muted hover:scale-110 active:scale-95 transition-all duration-300 z-20"
           aria-label="Previous testimonial"
         >
           <ChevronLeft className="w-5 h-5" />
@@ -181,7 +181,7 @@ export default function TestimonialsSection() {
 
         <button
           onClick={handleNext}
-          className="absolute top-1/2 right-2 -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 hover:scale-110 active:scale-95 transition-all duration-300 z-20"
+          className="absolute top-1/2 right-2 -translate-y-1/2 bg-background rounded-full p-2 shadow-md hover:bg-muted hover:scale-110 active:scale-95 transition-all duration-300 z-20"
           aria-label="Next testimonial"
         >
           <ChevronRight className="w-5 h-5" />
@@ -195,7 +195,7 @@ export default function TestimonialsSection() {
                 setAutoplay(false)
                 setCurrentIndex(index)
               }}
-              className={`w-3 h-3 rounded-full transition-all duration-300 ${index === currentIndex ? "bg-primary scale-125" : "bg-gray-300"
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${index === currentIndex ? "bg-primary scale-125" : "bg-muted-foreground"
                 }`}
               aria-label={`Go to testimonial ${index + 1}`}
             />
@@ -206,16 +206,16 @@ export default function TestimonialsSection() {
   }
 
   return (
-    <section className="salon-section bg-gradient-to-br from-primary/5 to-secondary/5 relative overflow-hidden animate-fadeIn">
+    <section className="salon-section bg-gradient-to-br from-neutral-900/5 to-neutral-400/10 relative overflow-hidden animate-fadeIn">
       {/* Decorative Pattern */}
       <div className="absolute inset-0 pointer-events-none opacity-30 animate-float">
-        <div className="absolute inset-0 bg-salon-pattern"></div>
+        <div className="absolute inset-0 bg-neutral-800/10"></div>
       </div>
 
       <div className="container-custom relative z-10">
         <div className="salon-section-title animate-fadeInDown mb-8">
-          <h2 className="heading-lg pb-5 flex justify-center">What Our Customers Say</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
+          <h2 className="heading-lg pb-5 flex justify-center text-neutral-900">What Our Customers Say</h2>
+          <p className="text-neutral-500 max-w-2xl mx-auto">
             Don't just take our word for it. Here's what our customers have to say about their shopping experience.
           </p>
         </div>
@@ -225,5 +225,6 @@ export default function TestimonialsSection() {
         </div>
       </div>
     </section>
-  )
+    )
 }
+

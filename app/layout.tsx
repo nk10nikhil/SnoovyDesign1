@@ -6,6 +6,7 @@ import Header from "@/components/layout/header"
 import Footer from "@/components/layout/footer"
 import WhatsAppWidget from "@/components/widgets/whatsapp-widget"
 import GoogleAnalytics from "@/components/analytics/google-analytics"
+import { ThemeProvider } from "@/components/theme-provider"
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -37,11 +38,17 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${poppins.variable} font-sans`}>
-        <GoogleAnalytics />
-        <Header />
-        <main>{children}</main>
-        <Footer />
-        <WhatsAppWidget />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+        >
+          <GoogleAnalytics />
+          <Header />
+          <main>{children}</main>
+          <Footer />
+          <WhatsAppWidget />
+        </ThemeProvider>
       </body>
     </html>
   )

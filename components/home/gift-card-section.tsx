@@ -4,7 +4,7 @@ import Link from "next/link"
 
 export default function GiftCardSection() {
   return (
-    <section className="section-padding bg-white">
+    <section className="section-padding bg-background">
       <div className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative h-[400px] rounded-lg overflow-hidden">
@@ -14,27 +14,27 @@ export default function GiftCardSection() {
               fill
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-            <div className="absolute bottom-8 left-8 right-8 text-white">
-              <div className="bg-white/20 backdrop-blur-md rounded-lg p-6 border border-white/30">
+            <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent"></div>
+            <div className="absolute bottom-8 left-8 right-8 text-primary-foreground">
+              <div className="bg-background/20 backdrop-blur-md rounded-lg p-6 border border-foreground/30">
                 <h3 className="text-2xl font-bold mb-2">Snoovy Gift Card</h3>
-                <p className="text-white/90">The perfect gift for any occasion</p>
+                <p className="text-primary-foreground/90">The perfect gift for any occasion</p>
               </div>
             </div>
           </div>
 
           <div>
             <h2 className="heading-lg mb-6">Give the Gift of Style</h2>
-            <p className="text-gray-600 mb-4">
+            <p className="text-muted-foreground mb-4">
               Looking for the perfect gift? A Snoovy gift card is ideal for birthdays, anniversaries, or just to
               show someone you care.
             </p>
-            <p className="text-gray-600 mb-6">
+            <p className="text-muted-foreground mb-6">
               Our digital and physical gift cards can be customized with your personal message and are available in
               various denominations.
             </p>
 
-            <div className="bg-gray-50 rounded-lg p-6 mb-8">
+            <div className="bg-muted rounded-lg p-6 mb-8">
               <h3 className="text-xl font-bold mb-4">Gift Card Features:</h3>
               <ul className="space-y-2">
                 <li className="flex items-start">
@@ -61,7 +61,7 @@ export default function GiftCardSection() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button asChild size="lg" className="bg-primary text-white">
+              <Button asChild size="lg" className="bg-primary text-primary-foreground">
                 <Link href="/gift-cards">Purchase a Gift Card</Link>
               </Button>
               <Button asChild size="lg" variant="outline">

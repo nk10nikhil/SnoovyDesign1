@@ -49,11 +49,11 @@ const categories = [
 
 export default function ServicesOverview() {
   return (
-    <section className="section-padding bg-gray-50">
+    <section className="section-padding bg-muted">
       <div className="container-custom">
         <div className="text-center mb-8 sm:mb-16 animate-fadeInUp">
           <h2 className="heading-lg mb-4">Our Collections</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Explore our curated collections of clothing and accessories for every occasion.
           </p>
         </div>
@@ -69,7 +69,7 @@ export default function ServicesOverview() {
                 {category.icon}
               </div>
               <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3">{category.title}</h3>
-              <p className="text-gray-600 text-sm sm:text-base mb-3 sm:mb-6">{category.description}</p>
+              <p className="text-muted-foreground text-sm sm:text-base mb-3 sm:mb-6">{category.description}</p>
               <Link
                 href={category.link}
                 className="text-primary font-medium hover:text-primary/80 transition-colors inline-flex items-center group text-sm sm:text-base"

@@ -22,13 +22,13 @@ const features = [
   },
 ]
 
-export default function WhyChooseUsSection() {
+export default function FeaturedSection() {
   return (
-    <section className="section-padding bg-white">
+    <section className="section-padding bg-background">
       <div className="container-custom">
         <div className="text-center mb-16">
-          <h2 className="heading-lg mb-4">Why Choose Glow Salon?</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <h2 className="heading-lg mb-4">Why Choose Us?</h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Experience the difference with our commitment to excellence, luxury, and personalized care.
           </p>
         </div>
@@ -43,16 +43,16 @@ export default function WhyChooseUsSection() {
                   fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent"></div>
                 <div className="absolute bottom-4 left-4 right-4">
                   <div className="flex items-center">
-                    <div className="p-2 bg-white/90 rounded-full mr-3">{feature.icon}</div>
-                    <h3 className="text-xl font-bold text-white">{feature.title}</h3>
+                    <div className="p-2 bg-background/90 rounded-full mr-3">{feature.icon}</div>
+                    <h3 className="text-xl font-bold text-foreground">{feature.title}</h3>
                   </div>
                 </div>
               </div>
               <div className="p-6">
-                <p className="text-gray-600">{feature.description}</p>
+                <p className="text-muted-foreground">{feature.description}</p>
               </div>
             </div>
           ))}

@@ -63,7 +63,7 @@ export default function LocationMap() {
   }, [])
 
   if (!isMounted || !leafletIcon) {
-    return <div className="h-[400px] rounded-lg overflow-hidden shadow-md flex items-center justify-center bg-gray-100">Loading map...</div>
+    return <div className="h-[400px] rounded-lg overflow-hidden shadow-md flex items-center justify-center bg-muted">Loading map...</div>
   }
 
   return (

@@ -97,7 +97,7 @@ html {
   }
 
   .salon-card {
-    @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden;
+    @apply bg-card rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden;
   }
 
   .btn-primary {

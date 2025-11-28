@@ -48,11 +48,11 @@ const products = [
 
 export default function NewArrivalsSection() {
   return (
-    <section className="section-padding bg-white">
+    <section className="section-padding bg-background">
       <div className="container-custom">
         <div className="text-center mb-8 sm:mb-16">
           <h2 className="heading-lg mb-4">New Arrivals</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Check out the latest additions to our collection. Fresh styles, just for you.
           </p>
         </div>
@@ -72,7 +72,7 @@ export default function NewArrivalsSection() {
               </div>
               <div className="p-3 sm:p-6">
                 <div className="flex items-center mb-1 sm:mb-2">
-                  <div className="flex text-yellow-400">
+                  <div className="flex text-primary">
                     {[...Array(5)].map((_, i) => (
                       <Star
                         key={i}
@@ -81,12 +81,12 @@ export default function NewArrivalsSection() {
                       />
                     ))}
                   </div>
-                  <span className="text-xs sm:text-sm text-gray-500 ml-1 sm:ml-2">{product.rating}</span>
+                  <span className="text-xs sm:text-sm text-muted-foreground ml-1 sm:ml-2">{product.rating}</span>
                 </div>
                 <h3 className="text-sm sm:text-lg font-bold mb-0.5 sm:mb-1 line-clamp-1">
                   <Link href={product.link}>{product.name}</Link>
                 </h3>
-                <p className="text-gray-600 text-xs sm:text-sm mb-2 sm:mb-3 line-clamp-2">{product.description}</p>
+                <p className="text-muted-foreground text-xs sm:text-sm mb-2 sm:mb-3 line-clamp-2">{product.description}</p>
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
                   <span className="text-base sm:text-lg font-bold mb-2 sm:mb-0">${product.price}</span>
                   <Button asChild size="sm" className="bg-secondary text-secondary-foreground hover:bg-secondary/90 py-1 text-xs sm:text-sm w-full sm:w-auto">
@@ -102,7 +102,7 @@ export default function NewArrivalsSection() {
         </div>
 
         <div className="text-center mt-8 sm:mt-12">
-          <Button asChild size="lg" className="bg-primary text-white">
+          <Button asChild size="lg" className="bg-primary text-primary-foreground">
             <Link href="/products">View All Products</Link>
           </Button>
         </div>

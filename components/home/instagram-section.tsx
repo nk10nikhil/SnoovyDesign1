@@ -15,7 +15,7 @@ export default function InstagramSection() {
       <div className="container-custom">
         <div className="text-center mb-12">
           <h2 className="heading-lg mb-6">Join Our Instagram Community</h2>
-          <p className="text-xl text-gray-600 mb-8">
+          <p className="text-xl text-muted-foreground mb-8">
             Follow us on Instagram for daily style inspiration, new arrivals, and exclusive offers.
           </p>
           <div className="flex items-center justify-center mb-8">

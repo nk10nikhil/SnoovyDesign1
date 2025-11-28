@@ -39,11 +39,11 @@ const faqs = [
 
 export default function FAQSection() {
   return (
-    <section className="section-padding bg-gray-50">
+    <section className="section-padding bg-muted">
       <div className="container-custom">
         <div className="text-center mb-16">
           <h2 className="heading-lg mb-4">Frequently Asked Questions</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Find answers to common questions about our products, shipping, and returns.
           </p>
         </div>
@@ -55,15 +55,15 @@ export default function FAQSection() {
                 <AccordionTrigger className="px-6 py-4 text-left font-semibold hover:text-primary">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="px-6 pb-4 text-gray-600">{faq.answer}</AccordionContent>
+                <AccordionContent className="px-6 pb-4 text-muted-foreground">{faq.answer}</AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>
         </div>
 
         <div className="text-center mt-12">
-          <p className="text-gray-600 mb-4">Still have questions? We're here to help!</p>
-          <Button asChild size="lg" className="bg-primary text-white">
+          <p className="text-muted-foreground mb-4">Still have questions? We're here to help!</p>
+          <Button asChild size="lg" className="bg-primary text-primary-foreground">
             <Link href="/contact">Contact Us</Link>
           </Button>
         </div>

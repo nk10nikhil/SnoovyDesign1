@@ -29,7 +29,7 @@ export default function FeaturedProductsSection() {
       <div className="container-custom">
         <div className="text-center mb-8 sm:mb-16">
           <h2 className="heading-lg mb-4">Featured Products</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Discover our handpicked selection of must-have items for this season.
           </p>
         </div>

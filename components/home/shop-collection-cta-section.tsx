@@ -7,7 +7,7 @@ export default function ShopCollectionCTASection() {
       <div className="container-custom">
         <div className="text-center">
           <h2 className="heading-lg mb-6">Ready to Refresh Your Wardrobe?</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto mb-8 text-lg">
+          <p className="text-muted-foreground max-w-2xl mx-auto mb-8 text-lg">
             Explore our latest collection of must-have styles and find your new favorite outfit.
           </p>
           <Button

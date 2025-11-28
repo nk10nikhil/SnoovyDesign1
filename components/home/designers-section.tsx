@@ -59,11 +59,11 @@ const designers = [
 
 export default function DesignersSection() {
   return (
-    <section className="section-padding bg-white">
+    <section className="section-padding bg-background">
       <div className="container-custom">
         <div className="text-center mb-8 sm:mb-16">
           <h2 className="heading-lg mb-4">Meet Our Designers</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             The creative minds behind our collections, dedicated to bringing you innovative and stylish designs.
           </p>
         </div>
@@ -73,13 +73,13 @@ export default function DesignersSection() {
             <div key={index} className="salon-card overflow-hidden hover-lift">
               <div className="relative h-40 sm:h-72">
                 <Image src={designer.image || "/placeholder.svg"} alt={designer.name} fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               </div>
 
               <div className="p-3 sm:p-6">
                 <h3 className="text-base sm:text-xl font-bold mb-0 sm:mb-1 line-clamp-1">{designer.name}</h3>
                 <p className="text-primary text-xs sm:text-base font-medium mb-1 sm:mb-3 line-clamp-1">{designer.role}</p>
-                <p className="text-gray-600 text-xs sm:text-sm mb-2 sm:mb-4 line-clamp-3 sm:line-clamp-none">{designer.bio}</p>
+                <p className="text-muted-foreground text-xs sm:text-sm mb-2 sm:mb-4 line-clamp-3 sm:line-clamp-none">{designer.bio}</p>
 
                 <div className="hidden sm:block mb-4">
                   <p className="text-sm font-semibold mb-2">Focus:</p>
@@ -102,21 +102,21 @@ export default function DesignersSection() {
                 <div className="flex space-x-2 sm:space-x-3">
                   <a
                     href={designer.social.instagram}
-                    className="bg-gray-100 p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-white transition-colors"
+                    className="bg-muted p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors"
                     aria-label={`${designer.name}'s Instagram`}
                   >
                     <Instagram className="h-3 w-3 sm:h-4 sm:w-4" />
                   </a>
                   <a
                     href={designer.social.twitter}
-                    className="bg-gray-100 p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-white transition-colors"
+                    className="bg-muted p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors"
                     aria-label={`${designer.name}'s Twitter`}
                   >
                     <Twitter className="h-3 w-3 sm:h-4 sm:w-4" />
                   </a>
                   <a
                     href={designer.social.linkedin}
-                    className="bg-gray-100 p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-white transition-colors"
+                    className="bg-muted p-1.5 sm:p-2 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors"
                     aria-label={`${designer.name}'s LinkedIn`}
                   >
                     <Linkedin className="h-3 w-3 sm:h-4 sm:w-4" />

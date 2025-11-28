@@ -37,11 +37,11 @@ const styleGuides = [
 
 export default function StyleGuideSection() {
   return (
-    <section className="section-padding bg-gray-50">
+    <section className="section-padding bg-muted">
       <div className="container-custom">
         <div className="text-center mb-16">
           <h2 className="heading-lg mb-4">Style Guide</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Get inspired and stay ahead of the curve with our expert fashion tips and style guides.
           </p>
         </div>
@@ -57,12 +57,12 @@ export default function StyleGuideSection() {
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute top-4 left-4 bg-primary text-white text-xs font-semibold px-3 py-1 rounded-full">
+                  <div className="absolute top-4 left-4 bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full">
                     {post.category}
                   </div>
                 </div>
                 <div className="p-6 flex flex-col flex-grow">
-                  <div className="flex items-center text-gray-500 text-sm mb-3">
+                  <div className="flex items-center text-muted-foreground text-sm mb-3">
                     <Calendar className="h-4 w-4 mr-1" />
                     <span>{post.date}</span>
                     <span className="mx-2">•</span>
@@ -70,7 +70,7 @@ export default function StyleGuideSection() {
                     <span>{post.readTime}</span>
                   </div>
                   <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors">{post.title}</h3>
-                  <p className="text-gray-600 mb-4 flex-grow">{post.excerpt}</p>
+                  <p className="text-muted-foreground mb-4 flex-grow">{post.excerpt}</p>
                   <div className="flex items-center text-primary font-medium group-hover:translate-x-2 transition-transform">
                     <span>Read More</span>
                     <ArrowRight className="ml-2 h-4 w-4" />

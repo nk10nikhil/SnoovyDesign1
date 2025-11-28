@@ -37,7 +37,7 @@ export default function LoyaltyProgramSection() {
             <Star className="h-8 w-8 text-primary" />
           </div>
           <h2 className="heading-lg mb-4">Snoovy Loyalty Program</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Join our exclusive loyalty program and enjoy premium benefits, special discounts, and VIP treatment.
           </p>
         </div>
@@ -49,18 +49,18 @@ export default function LoyaltyProgramSection() {
                 {benefit.icon}
               </div>
               <h3 className="text-xl font-bold mb-2">{benefit.title}</h3>
-              <p className="text-gray-600">{benefit.description}</p>
+              <p className="text-muted-foreground">{benefit.description}</p>
             </div>
           ))}
         </div>
 
         <div className="salon-card p-8 max-w-3xl mx-auto text-center">
           <h3 className="text-2xl font-bold mb-4">Ready to Join?</h3>
-          <p className="text-gray-600 mb-6">
+          <p className="text-muted-foreground mb-6">
             Sign up for our loyalty program today and start enjoying exclusive benefits with your very first purchase.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Button asChild size="lg" className="bg-primary text-white">
+            <Button asChild size="lg" className="bg-primary text-primary-foreground">
               <Link href="/loyalty">Join Now</Link>
             </Button>
             <Button asChild size="lg" variant="outline">
