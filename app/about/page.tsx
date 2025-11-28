@@ -5,7 +5,7 @@ import Link from "next/link"
 
 export const metadata: Metadata = {
   title: "About Us - GlamourGrid",
-  description: "Learn about GlamourGrid history, mission, and our team of expert stylists.",
+  description: "Learn about GlamourGrid's story, our passion for fashion, and our team of talented designers.",
 }
 
 export default function AboutPage() {
@@ -15,7 +15,7 @@ export default function AboutPage() {
         <div className="container-custom">
           <h1 className="heading-xl text-white text-center mb-4">About GlamourGrid</h1>
           <p className="text-xl text-white/90 text-center max-w-2xl mx-auto">
-            Discover our story, our passion for beauty, and our commitment to excellence.
+            Discover our story, our passion for fashion, and our commitment to quality and style.
           </p>
         </div>
       </div>
@@ -24,21 +24,19 @@ export default function AboutPage() {
           <div>
             <h2 className="heading-lg mb-6">Our Story</h2>
             <p className="text-gray-600 mb-4">
-              Founded in 2020, GlamourGrid has been at the forefront of beauty and style in India. Our journey began
-              with a simple vision: to provide top-quality beauty services in a welcoming, luxurious environment.
+              Founded in 2020, GlamourGrid was born from a desire to create high-quality, stylish clothing that is both accessible and sustainable. Our journey began with a simple vision: to empower individuals to express themselves through fashion.
             </p>
             <p className="text-gray-600 mb-4">
-              Over the years, we've grown from a small local salon to a renowned beauty destination, thanks to our
-              commitment to excellence and our passionate team of skilled professionals.
+              Over the years, we've grown from a small online boutique to a renowned fashion brand, thanks to our commitment to quality, our loyal customers, and our talented team of designers.
             </p>
             <Button asChild className="mt-4">
-              <Link href="/booking">Book an Appointment</Link>
+              <Link href="/products">Shop Our Collection</Link>
             </Button>
           </div>
           <div className="relative h-[400px] rounded-lg overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&h=600&fit=crop&crop=focalpoint&auto=format&q=80"
-              alt="GlamourGrid Interior"
+              src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&h=600&fit=crop&crop=focalpoint&auto=format&q=80"
+              alt="GlamourGrid Store"
               fill
               className="object-cover"
             />
@@ -48,27 +46,26 @@ export default function AboutPage() {
         <div className="text-center mb-20">
           <h2 className="heading-lg mb-6">Our Mission</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            At GlamourGrid, our mission is to enhance the natural beauty of every client, boost their confidence, and
-            provide a relaxing and rejuvenating experience that leaves them feeling refreshed and radiant.
+            At GlamourGrid, our mission is to create clothing that not only looks good but also feels good. We are committed to using sustainable materials and ethical manufacturing practices to create a better future for fashion.
           </p>
         </div>
 
         <div className="mb-20">
-          <h2 className="heading-lg text-center mb-12">Meet Our Team</h2>
+          <h2 className="heading-lg text-center mb-12">Meet Our Designers</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?w=300&h=300&fit=crop&crop=faces&auto=format&q=80",
+              "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=faces&auto=format&q=80",
               "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&crop=faces&auto=format&q=80",
               "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=faces&auto=format&q=80",
             ].map((image, index) => (
               <div key={index} className="salon-card text-center p-6">
                 <div className="relative w-40 h-40 rounded-full overflow-hidden mx-auto mb-4">
-                  <Image src={image || "/placeholder.svg"} alt={`Stylist ${index + 1}`} fill className="object-cover" />
+                  <Image src={image || "/placeholder.svg"} alt={`Designer ${index + 1}`} fill className="object-cover" />
                 </div>
-                <h3 className="text-xl font-semibold mb-2">Stylist Name</h3>
-                <p className="text-gray-600 mb-4">Expert in haircuts, coloring, and styling</p>
-                <Link href="/booking" className="text-primary hover:text-primary-dark transition-colors">
-                  Book with this stylist
+                <h3 className="text-xl font-semibold mb-2">Designer Name</h3>
+                <p className="text-gray-600 mb-4">Lead Designer</p>
+                <Link href="/collections" className="text-primary hover:text-primary-dark transition-colors">
+                  View Collections
                 </Link>
               </div>
             ))}
@@ -76,13 +73,12 @@ export default function AboutPage() {
         </div>
 
         <div className="text-center">
-          <h2 className="heading-lg mb-6">Experience the Glow Difference</h2>
+          <h2 className="heading-lg mb-6">Experience the GlamourGrid Difference</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-            We invite you to visit GlamourGrid and experience our commitment to beauty, style, and exceptional service
-            firsthand.
+            We invite you to explore our collections and experience our commitment to quality, style, and sustainability firsthand.
           </p>
           <Button asChild size="lg">
-            <Link href="/booking">Book Your Appointment Today</Link>
+            <Link href="/products">Shop Now</Link>
           </Button>
         </div>
       </div>

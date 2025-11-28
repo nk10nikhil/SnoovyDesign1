@@ -2,48 +2,48 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import Image from "next/image"
 
-const services = [
+const categories = [
   {
     icon: (
       <Image
-        src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
-        alt="Hairstyling"
+        src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
+        alt="Men's Collection"
         width={32}
         height={32}
         className="rounded-full object-cover"
       />
     ),
-    title: "Expert Haircuts & Styling",
-    description: "Precision cuts and trendsetting styles for all hair types.",
-    link: "/services#hair",
+    title: "Men's Collection",
+    description: "Discover the latest trends in men's fashion.",
+    link: "/collections#men",
   },
   {
     icon: (
       <Image
-        src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
-        alt="Nail Art"
+        src="https://images.unsplash.com/photo-1492707892479-748685c241d2?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
+        alt="Women's Collection"
         width={32}
         height={32}
         className="rounded-full object-cover"
       />
     ),
-    title: "Nail Art & Care",
-    description: "Express yourself with our creative nail designs and treatments.",
-    link: "/services#nails",
+    title: "Women's Collection",
+    description: "Explore our chic and stylish women's wear.",
+    link: "/collections#women",
   },
   {
     icon: (
       <Image
-        src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
-        alt="Makeup"
+        src="https://images.unsplash.com/photo-1572804013427-4d7ca726b655?w=100&h=100&fit=crop&crop=faces&auto=format&q=60"
+        alt="Accessories"
         width={32}
         height={32}
         className="rounded-full object-cover"
       />
     ),
-    title: "Makeup & Skincare",
-    description: "Enhance your natural beauty with our expert makeup and skincare services.",
-    link: "/services#beauty",
+    title: "Accessories",
+    description: "Complete your look with our trendy accessories.",
+    link: "/collections#accessories",
   },
 ]
 
@@ -52,26 +52,26 @@ export default function ServicesOverview() {
     <section className="section-padding bg-gray-50">
       <div className="container-custom">
         <div className="text-center mb-8 sm:mb-16 animate-fadeInUp">
-          <h2 className="heading-lg mb-4">Our Premium Services</h2>
+          <h2 className="heading-lg mb-4">Our Collections</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Indulge in our wide range of luxury beauty treatments, tailored to enhance your unique style.
+            Explore our curated collections of clothing and accessories for every occasion.
           </p>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-8">
-          {services.map((service, index) => (
+          {categories.map((category, index) => (
             <div
               key={index}
               className="salon-card p-3 sm:p-8 text-center transition-all duration-500 hover:shadow-xl hover:bg-primary/5 animate-fadeInUp"
               style={{ animationDelay: `${0.15 * (index + 1)}s` }}
             >
               <div className="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-primary/10 mb-3 sm:mb-6 animate-scaleIn hover:animate-float transition-all duration-300">
-                {service.icon}
+                {category.icon}
               </div>
-              <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3">{service.title}</h3>
-              <p className="text-gray-600 text-sm sm:text-base mb-3 sm:mb-6">{service.description}</p>
+              <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3">{category.title}</h3>
+              <p className="text-gray-600 text-sm sm:text-base mb-3 sm:mb-6">{category.description}</p>
               <Link
-                href={service.link}
+                href={category.link}
                 className="text-primary font-medium hover:text-primary/80 transition-colors inline-flex items-center group text-sm sm:text-base"
               >
                 Learn More
@@ -100,7 +100,7 @@ export default function ServicesOverview() {
             size="lg"
             className="btn-primary transition-all duration-300 hover:scale-105 hover:shadow-lg"
           >
-            <Link href="/services">View All Services</Link>
+            <Link href="/collections">View All Collections</Link>
           </Button>
         </div>
       </div>

@@ -9,8 +9,8 @@ export default function GiftCardSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative h-[400px] rounded-lg overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=800&fit=crop&crop=focalpoint&auto=format&q=80"
-              alt="Glow Salon Gift Card"
+              src="https://images.unsplash.com/photo-1544441893-675973e31985?w=800&h=800&fit=crop&crop=focalpoint&auto=format&q=80"
+              alt="GlamourGrid Gift Card"
               fill
               className="object-cover"
             />
@@ -24,7 +24,7 @@ export default function GiftCardSection() {
           </div>
 
           <div>
-            <h2 className="heading-lg mb-6">Give the Gift of Beauty</h2>
+            <h2 className="heading-lg mb-6">Give the Gift of Style</h2>
             <p className="text-gray-600 mb-4">
               Looking for the perfect gift? A GlamourGrid gift card is ideal for birthdays, anniversaries, or just to
               show someone you care.
@@ -39,7 +39,7 @@ export default function GiftCardSection() {
               <ul className="space-y-2">
                 <li className="flex items-start">
                   <span className="text-primary mr-2">•</span>
-                  <span>Available in denominations from ₹500 to ₹10,000</span>
+                  <span>Available in denominations from $25 to $500</span>
                 </li>
                 <li className="flex items-start">
                   <span className="text-primary mr-2">•</span>
@@ -51,7 +51,7 @@ export default function GiftCardSection() {
                 </li>
                 <li className="flex items-start">
                   <span className="text-primary mr-2">•</span>
-                  <span>Valid for all salon services and products</span>
+                  <span>Valid for all products sitewide</span>
                 </li>
                 <li className="flex items-start">
                   <span className="text-primary mr-2">•</span>

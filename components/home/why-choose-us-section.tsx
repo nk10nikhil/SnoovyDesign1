@@ -1,27 +1,27 @@
 import Image from "next/image"
-import { Users, Award, Sparkles } from "lucide-react"
+import { Feather, Zap, Truck } from "lucide-react"
 
 const features = [
   {
-    icon: <Users className="h-8 w-8 text-primary" />,
-    title: "Expert Stylists",
-    description: "Our team of certified professionals brings years of experience and creativity to every service.",
+    icon: <Feather className="h-8 w-8 text-primary" />,
+    title: "Quality Materials",
+    description: "Our garments are crafted from the finest materials for a luxurious feel and long-lasting wear.",
     image:
-      "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
+      "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
   },
   {
-    icon: <Award className="h-8 w-8 text-primary" />,
-    title: "Premium Products",
-    description: "We use only the highest quality, luxurious products to ensure the best results for our clients.",
+    icon: <Zap className="h-8 w-8 text-primary" />,
+    title: "Latest Trends",
+    description: "Stay ahead of the fashion curve with our curated collection of the latest styles and trends.",
     image:
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
   },
   {
-    icon: <Sparkles className="h-8 w-8 text-primary" />,
-    title: "Personalized Experience",
-    description: "Enjoy a tailored approach to beauty, with services customized to your unique style and needs.",
+    icon: <Truck className="h-8 w-8 text-primary" />,
+    title: "Free Shipping",
+    description: "Enjoy free shipping on all orders over $50. Shop from the comfort of your home.",
     image:
-      "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
+      "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&h=400&fit=crop&crop=focalpoint&auto=format&q=80",
   },
 ]
 
@@ -32,7 +32,7 @@ export default function WhyChooseUsSection() {
         <div className="text-center mb-16">
           <h2 className="heading-lg mb-4">Why Choose GlamourGrid?</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Experience the difference with our commitment to excellence, luxury, and personalized care.
+            Experience the difference with our commitment to quality, style, and customer satisfaction.
           </p>
         </div>
 

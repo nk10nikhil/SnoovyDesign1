@@ -14,14 +14,14 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "GlamourGrid - Beauty for All",
+  title: "GlamourGrid - Style for All",
   description:
-    "Premier unisex salon in India offering haircuts, styling, nail care, beauty treatments, and makeup services for men and women.",
-  keywords: "unisex salon, beauty salon India, haircuts, hairstyling, nail care, beauty treatments, makeup services",
+    "Your one-stop shop for the latest trends in fashion. Discover our collection of apparel for men and women.",
+  keywords: "online clothing store, fashion, apparel, men's wear, women's wear, trends",
   openGraph: {
-    title: "GlamourGrid - Beauty for All",
+    title: "GlamourGrid - Style for All",
     description:
-      "Premier unisex salon in India offering haircuts, styling, nail care, beauty treatments, and makeup services for men and women.",
+      "Your one-stop shop for the latest trends in fashion. Discover our collection of apparel for men and women.",
     images: ["/images/og-image.jpg"],
     type: "website",
     locale: "en_IN",

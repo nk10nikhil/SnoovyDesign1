@@ -1,53 +1,50 @@
 "use client"
 
-import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 const faqs = [
   {
-    question: "What are your salon's operating hours?",
+    question: "What is your shipping policy?",
     answer:
-      "Our salon is open Monday to Saturday from 10:00 AM to 8:00 PM, and on Sundays from 11:00 AM to 6:00 PM. We recommend booking appointments in advance, especially for weekends.",
+      "We offer free standard shipping on all orders over $50. For orders under $50, a flat rate of $5 applies. Expedited shipping options are also available at checkout.",
   },
   {
-    question: "Do I need to book an appointment or can I walk in?",
+    question: "How can I track my order?",
     answer:
-      "While we do accept walk-ins based on availability, we highly recommend booking an appointment to ensure you get your preferred time slot and stylist. You can book online through our website or by calling us.",
+      "Once your order has shipped, you will receive a confirmation email with a tracking number. You can use this number to track your order on the carrier's website.",
   },
   {
-    question: "What happens if I need to cancel my appointment?",
+    question: "What is your return policy?",
     answer:
-      "We understand that plans can change. We request that you notify us at least 24 hours in advance if you need to cancel or reschedule your appointment. Late cancellations or no-shows may incur a cancellation fee.",
+      "We accept returns within 30 days of purchase for a full refund or exchange. Items must be in their original condition with tags attached. Please visit our returns page for more information.",
   },
   {
-    question: "Do you offer services for both men and women?",
+    question: "How do I know what size to order?",
     answer:
-      "Yes, we are a unisex salon offering a wide range of services for both men and women. Our skilled stylists are trained to cater to all hair types and styles.",
+      "We have a size guide available on each product page to help you find the perfect fit. If you have any questions, our customer service team is happy to help.",
   },
   {
     question: "What payment methods do you accept?",
     answer:
-      "We accept cash, all major credit/debit cards, UPI payments, and digital wallets like Paytm and Google Pay. We also accept our salon gift cards as a form of payment.",
+      "We accept all major credit/debit cards, PayPal, and our store gift cards. All transactions are secure and encrypted.",
   },
   {
     question: "Do you sell gift cards?",
     answer:
-      "Yes, we offer both digital and physical gift cards in various denominations. They make perfect gifts for any occasion and can be used for any service or product at our salon.",
+      "Yes, we offer both digital and physical gift cards in various denominations. They make the perfect gift for any fashion lover.",
   },
 ]
 
 export default function FAQSection() {
-  const [openItem, setOpenItem] = useState<string | null>("item-0")
-
   return (
     <section className="section-padding bg-gray-50">
       <div className="container-custom">
         <div className="text-center mb-16">
           <h2 className="heading-lg mb-4">Frequently Asked Questions</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Find answers to common questions about our services, booking process, and policies.
+            Find answers to common questions about our products, shipping, and returns.
           </p>
         </div>
 

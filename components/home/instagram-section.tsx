@@ -3,10 +3,10 @@ import { Button } from "@/components/ui/button"
 import Image from "next/image"
 
 const instagramPosts = [
-  "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
-  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
-  "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
-  "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
+  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
+  "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
+  "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
+  "https://images.unsplash.com/photo-1581044777550-4cfa6ce24868?w=300&h=300&fit=crop&crop=focalpoint&auto=format&q=80",
 ]
 
 export default function InstagramSection() {
@@ -16,11 +16,11 @@ export default function InstagramSection() {
         <div className="text-center mb-12">
           <h2 className="heading-lg mb-6">Join Our Instagram Community</h2>
           <p className="text-xl text-gray-600 mb-8">
-            Follow us on Instagram for daily inspiration, behind-the-scenes content, and exclusive offers.
+            Follow us on Instagram for daily style inspiration, new arrivals, and exclusive offers.
           </p>
           <div className="flex items-center justify-center mb-8">
             <Instagram className="w-12 h-12 text-primary mr-4" />
-            <span className="text-4xl font-bold gradient-text">35K+ Followers</span>
+            <span className="text-4xl font-bold gradient-text">100K+ Followers</span>
           </div>
         </div>
 

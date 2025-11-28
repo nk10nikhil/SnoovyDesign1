@@ -8,41 +8,41 @@ const testimonials = [
   {
     id: 1,
     name: "Priya Sharma",
-    role: "Regular Customer",
+    role: "Happy Customer",
     image:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
     quote:
-      "I've been coming to Glow Salon for over a year now, and I'm always impressed with their hair coloring services. The stylists understand exactly what I want!",
+      "I absolutely love the dress I bought! The quality is amazing and it fits perfectly. I've received so many compliments.",
     rating: 5,
   },
   {
     id: 2,
     name: "Rohan Mehta",
-    role: "First-time Customer",
+    role: "First-time Buyer",
     image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
     quote:
-      "Best haircut ever! The stylist took time to understand what I wanted and gave great suggestions. Will definitely be coming back.",
+      "Great experience shopping here. The website is easy to use and the delivery was fast. The shirt I ordered is exactly as described.",
     rating: 5,
   },
   {
     id: 3,
     name: "Ananya Patel",
-    role: "Regular Customer",
+    role: "Fashion Enthusiast",
     image:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
+      "https://images.unsplash.com/photo-1499952127939-9bbf5db64585?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
     quote:
-      "Loved the nail art! The technicians are so creative and detail-oriented. My nails have never looked better.",
+      "I'm always on the lookout for unique pieces, and this store never disappoints. The collection is always fresh and trendy.",
     rating: 4,
   },
   {
     id: 4,
     name: "Vikram Singh",
-    role: "Monthly Customer",
+    role: "Regular Shopper",
     image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
+      "https://images.unsplash.com/photo-1566753323558-f4e0952af115?w=100&h=100&fit=crop&crop=faces&auto=format&q=60",
     quote:
-      "As a man who cares about grooming, I appreciate that this salon caters to both men and women. Great beard trimming and facial services!",
+      "I've bought several items from this store and I'm always happy with my purchase. The quality is consistent and the prices are reasonable.",
     rating: 5,
   },
 ]
@@ -216,8 +216,7 @@ export default function TestimonialsSection() {
         <div className="salon-section-title animate-fadeInDown mb-8">
           <h2 className="heading-lg pb-5 flex justify-center">What Our Customers Say</h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Don't just take our word for it. Here's what our clients have to say about their experiences at Glow Unisex
-            Salon.
+            Don't just take our word for it. Here's what our customers have to say about their shopping experience.
           </p>
         </div>
 
