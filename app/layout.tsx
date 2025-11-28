@@ -14,12 +14,12 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "GlamourGrid - Style for All",
+  title: "Snoovy - Style for All",
   description:
     "Your one-stop shop for the latest trends in fashion. Discover our collection of apparel for men and women.",
   keywords: "online clothing store, fashion, apparel, men's wear, women's wear, trends",
   openGraph: {
-    title: "GlamourGrid - Style for All",
+    title: "Snoovy - Style for All",
     description:
       "Your one-stop shop for the latest trends in fashion. Discover our collection of apparel for men and women.",
     images: ["/images/og-image.jpg"],

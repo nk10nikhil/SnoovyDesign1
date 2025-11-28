@@ -36,7 +36,7 @@ export default function LoyaltyProgramSection() {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/20 mb-4">
             <Star className="h-8 w-8 text-primary" />
           </div>
-          <h2 className="heading-lg mb-4">GlamourGrid Loyalty Program</h2>
+          <h2 className="heading-lg mb-4">Snoovy Loyalty Program</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Join our exclusive loyalty program and enjoy premium benefits, special discounts, and VIP treatment.
           </p>

@@ -7,7 +7,7 @@ const designers = [
   {
     name: "Priya Sharma",
     role: "Founder & Creative Director",
-    bio: "Priya's vision for GlamourGrid is to create timeless pieces that empower individuals to express their unique style.",
+    bio: "Priya's vision for Snoovy is to create timeless pieces that empower individuals to express their unique style.",
     image:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&crop=faces&auto=format&q=80",
     specialties: ["Knitwear", "Sustainable Fashion", "Avant-Garde"],

@@ -4,8 +4,8 @@ import ContactInfo from "@/components/contact/contact-info"
 import LocationMap from "@/components/contact/location-map"
 
 export const metadata: Metadata = {
-  title: "Contact Us - GlamourGrid",
-  description: "Get in touch with GlamourGrid. Find our location, contact information, and business hours.",
+  title: "Contact Us - Snoovy",
+  description: "Get in touch with Snoovy. Find our location, contact information, and business hours.",
 }
 
 export default function ContactPage() {

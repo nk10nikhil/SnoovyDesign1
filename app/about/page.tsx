@@ -4,8 +4,8 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "About Us - GlamourGrid",
-  description: "Learn about GlamourGrid's story, our passion for fashion, and our team of talented designers.",
+  title: "About Us - Snoovy",
+  description: "Learn about Snoovy's story, our passion for fashion, and our team of talented designers.",
 }
 
 export default function AboutPage() {
@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <div className="bg-gradient-to-r from-primary to-primary-light py-20 mb-12">
         <div className="container-custom">
-          <h1 className="heading-xl text-white text-center mb-4">About GlamourGrid</h1>
+          <h1 className="heading-xl text-white text-center mb-4">About Snoovy</h1>
           <p className="text-xl text-white/90 text-center max-w-2xl mx-auto">
             Discover our story, our passion for fashion, and our commitment to quality and style.
           </p>
@@ -24,7 +24,7 @@ export default function AboutPage() {
           <div>
             <h2 className="heading-lg mb-6">Our Story</h2>
             <p className="text-gray-600 mb-4">
-              Founded in 2020, GlamourGrid was born from a desire to create high-quality, stylish clothing that is both accessible and sustainable. Our journey began with a simple vision: to empower individuals to express themselves through fashion.
+              Founded in 2020, Snoovy was born from a desire to create high-quality, stylish clothing that is both accessible and sustainable. Our journey began with a simple vision: to empower individuals to express themselves through fashion.
             </p>
             <p className="text-gray-600 mb-4">
               Over the years, we've grown from a small online boutique to a renowned fashion brand, thanks to our commitment to quality, our loyal customers, and our talented team of designers.
@@ -36,7 +36,7 @@ export default function AboutPage() {
           <div className="relative h-[400px] rounded-lg overflow-hidden">
             <Image
               src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&h=600&fit=crop&crop=focalpoint&auto=format&q=80"
-              alt="GlamourGrid Store"
+              alt="Snoovy Store"
               fill
               className="object-cover"
             />
@@ -46,7 +46,7 @@ export default function AboutPage() {
         <div className="text-center mb-20">
           <h2 className="heading-lg mb-6">Our Mission</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            At GlamourGrid, our mission is to create clothing that not only looks good but also feels good. We are committed to using sustainable materials and ethical manufacturing practices to create a better future for fashion.
+            At Snoovy, our mission is to create clothing that not only looks good but also feels good. We are committed to using sustainable materials and ethical manufacturing practices to create a better future for fashion.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ export default function AboutPage() {
         </div>
 
         <div className="text-center">
-          <h2 className="heading-lg mb-6">Experience the GlamourGrid Difference</h2>
+          <h2 className="heading-lg mb-6">Experience the Snoovy Difference</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             We invite you to explore our collections and experience our commitment to quality, style, and sustainability firsthand.
           </p>

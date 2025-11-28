@@ -30,7 +30,7 @@ export default function LocationMap() {
     >
       {/* Decorative elements */}
       <div className={`absolute top-4 left-4 bg-white/90 backdrop-blur-sm z-[999] p-3 rounded-lg shadow-md transition-all duration-500 ${isHovered ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-4'}`}>
-        <h3 className="font-semibold text-sm">GlamourGrid</h3>
+        <h3 className="font-semibold text-sm">Snoovy</h3>
         <p className="text-xs text-gray-600">GCET, Greater Noida, UP, India</p>
       </div>
 

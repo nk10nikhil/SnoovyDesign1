@@ -3,7 +3,7 @@ import NewArrivalsBanner from "@/components/new-arrivals/new-arrivals-banner"
 import ProductGrid from "@/components/new-arrivals/product-grid"
 
 export const metadata: Metadata = {
-  title: "New Arrivals - GlamourGrid",
+  title: "New Arrivals - Snoovy",
   description:
     "Check out the latest additions to our collection. Fresh styles, just for you.",
 }

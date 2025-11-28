@@ -14,7 +14,7 @@ import InstagramSection from "@/components/home/instagram-section";
 import ShopCollectionCTASection from "@/components/home/shop-collection-cta-section";
 
 export const metadata: Metadata = {
-  title: "GlamourGrid - Style for All",
+  title: "Snoovy - Style for All",
   description:
     "Your one-stop shop for the latest trends in fashion. Discover our collection of apparel for men and women.",
 };
