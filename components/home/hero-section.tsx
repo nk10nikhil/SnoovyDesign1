@@ -1,52 +1,54 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import Link from "next/link"
-import Image from "next/image"
-import { Button } from "@/components/ui/button"
-import { ChevronDown, ShoppingCart, Sparkles } from "lucide-react"
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { ChevronDown, ShoppingCart, Sparkles } from "lucide-react";
 
 export default function HeroSection() {
-  const [typedText, setTypedText] = useState("")
-  const [typingComplete, setTypingComplete] = useState(false)
-  const [currentImageIndex, setCurrentImageIndex] = useState(0)
+  const [typedText, setTypedText] = useState("");
+  const [typingComplete, setTypingComplete] = useState(false);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
-  const fullText = "Latest Styles"
+  const fullText = "Latest Styles";
 
   // Image slideshow for background
   const backgroundImages = [
     "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1920&h=1080&fit=crop&crop=focalpoint&auto=format&q=80",
     "https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=1920&h=1080&fit=crop&crop=focalpoint&auto=format&q=80",
-    "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1920&h=1080&fit=crop&crop=focalpoint&auto=format&q=80"
-  ]
+    "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1920&h=1080&fit=crop&crop=focalpoint&auto=format&q=80",
+  ];
 
   // Typing animation effect
   useEffect(() => {
     if (typedText.length < fullText.length) {
       const timeout = setTimeout(() => {
-        setTypedText(fullText.slice(0, typedText.length + 1))
-      }, 100)
-      return () => clearTimeout(timeout)
+        setTypedText(fullText.slice(0, typedText.length + 1));
+      }, 100);
+      return () => clearTimeout(timeout);
     } else {
-      setTypingComplete(true)
+      setTypingComplete(true);
     }
-  }, [typedText])
+  }, [typedText]);
 
   // Background image slideshow
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentImageIndex((prevIndex) => (prevIndex + 1) % backgroundImages.length)
-    }, 7000)
-    return () => clearInterval(interval)
-  }, [])
+      setCurrentImageIndex(
+        (prevIndex) => (prevIndex + 1) % backgroundImages.length
+      );
+    }, 7000);
+    return () => clearInterval(interval);
+  }, []);
 
   // Smooth scroll function
   const scrollToNextSection = () => {
     window.scrollTo({
       top: window.innerHeight,
-      behavior: "smooth"
-    })
-  }
+      behavior: "smooth",
+    });
+  };
 
   return (
     <section className="relative min-h-screen flex items-center pt-16 overflow-hidden">
@@ -54,8 +56,9 @@ export default function HeroSection() {
       {backgroundImages.map((src, index) => (
         <div
           key={index}
-          className={`absolute inset-0 z-0 transition-opacity duration-1000 ${index === currentImageIndex ? "opacity-100" : "opacity-0"
-            }`}
+          className={`absolute inset-0 z-0 transition-opacity duration-1000 ${
+            index === currentImageIndex ? "opacity-100" : "opacity-0"
+          }`}
         >
           <Image
             src={src}
@@ -68,54 +71,74 @@ export default function HeroSection() {
       ))}
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 z-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40"></div>
+      <div className="absolute inset-0 z-0 bg-gradient-to-r from-gray-900/80 via-gray-900/60 to-gray-700/40"></div>
 
       {/* Decorative Elements */}
       <div className="absolute inset-0 z-0 overflow-hidden">
-        <div className="absolute top-1/4 right-1/4 w-72 h-72 bg-blue-600/20 rounded-full blur-[100px] animate-float"></div>
-        <div className="absolute bottom-1/3 left-1/3 w-96 h-96 bg-red-500/20 rounded-full blur-[100px] animate-float"
-          style={{ animationDelay: "2s" }}></div>
-        <div className="absolute top-1/2 right-1/3 w-64 h-64 bg-green-500/20 rounded-full blur-[80px] animate-float"
-          style={{ animationDelay: "1s" }}></div>
+        <div className="absolute top-1/4 right-1/4 w-72 h-72 bg-gray-500/20 rounded-full blur-[100px] animate-float"></div>
+        <div
+          className="absolute bottom-1/3 left-1/3 w-96 h-96 bg-gray-400/20 rounded-full blur-[100px] animate-float"
+          style={{ animationDelay: "2s" }}
+        ></div>
+        <div
+          className="absolute top-1/2 right-1/3 w-64 h-64 bg-gray-600/20 rounded-full blur-[80px] animate-float"
+          style={{ animationDelay: "1s" }}
+        ></div>
       </div>
 
       <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl relative z-10">
         {/* Promotional Badge */}
-        <div className="absolute -top-6 right-10 md:top-4 md:right-20 transform rotate-6 animate-bounce"
-          style={{ animationDuration: "3s" }}>
-          <div className="bg-gradient-to-r from-blue-600/70 to-red-500/70 backdrop-blur-md text-white text-xs md:text-sm font-bold px-6 py-2 rounded-full shadow-lg shadow-red-500/30 border border-white/20">
-            <span className="flex items-center"><Sparkles className="w-4 h-4 mr-1.5" /> 50% OFF First Order</span>
+        <div
+          className="absolute -top-6 right-10 md:top-4 md:right-20 transform rotate-6 animate-bounce"
+          style={{ animationDuration: "3s" }}
+        >
+          <div className="bg-gradient-to-r from-gray-800/70 to-gray-500/70 backdrop-blur-md text-white text-xs md:text-sm font-bold px-6 py-2 rounded-full shadow-lg shadow-gray-500/30 border border-white/20">
+            <span className="flex items-center">
+              <Sparkles className="w-4 h-4 mr-1.5" /> 50% OFF First Order
+            </span>
           </div>
         </div>
 
         <div className="max-w-4xl text-white">
-          <div className="inline-block mb-5 text-sm md:text-base bg-gradient-to-r from-blue-600/30 to-red-500/30 backdrop-blur-sm px-5 py-2 rounded-full animate-fadeInDown border border-blue-500/20 shadow-sm shadow-blue-500/10">
-            <span className="animate-pulse mr-2">🔥</span> Premium Clothing Collection
+          <div className="inline-block mb-5 text-sm md:text-base bg-gradient-to-r from-gray-800/30 to-gray-500/30 backdrop-blur-sm px-5 py-2 rounded-full animate-fadeInDown border border-gray-500/20 shadow-sm shadow-gray-500/10">
+            <span className="animate-pulse mr-2">🔥</span> Premium Clothing
+            Collection
           </div>
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold mb-8 leading-tight tracking-tight animate-fadeInDown">
             Discover The{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-red-500 relative">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-900 to-gray-500 relative">
               {typedText}
-              <span className={`absolute right-0 top-0 h-full w-1 bg-white ${typingComplete ? 'animate-pulse' : ''}`}
-                style={{ opacity: typingComplete ? 1 : 0 }}></span>
+              <span
+                className={`absolute right-0 top-0 h-full w-1 bg-white ${
+                  typingComplete ? "animate-pulse" : ""
+                }`}
+                style={{ opacity: typingComplete ? 1 : 0 }}
+              ></span>
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl lg:text-3xl mb-10 text-gray-100 leading-relaxed max-w-3xl animate-fadeInUp" style={{ animationDelay: "0.2s" }}>
-            Explore our curated collection of high-quality apparel. Where style meets comfort and confidence is born.
+          <p
+            className="text-xl md:text-2xl lg:text-3xl mb-10 text-gray-100 leading-relaxed max-w-3xl animate-fadeInUp"
+            style={{ animationDelay: "0.2s" }}
+          >
+            Explore our curated collection of high-quality apparel. Where style
+            meets comfort and confidence is born.
           </p>
 
-          <div className="flex flex-wrap gap-5 animate-fadeInUp" style={{ animationDelay: "0.4s" }}>
+          <div
+            className="flex flex-wrap gap-5 animate-fadeInUp"
+            style={{ animationDelay: "0.4s" }}
+          >
             <Button
               asChild
               size="lg"
-              className="text-base md:text-lg px-8 py-7 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-red-500/20 relative overflow-hidden group bg-gradient-to-r from-blue-600 to-red-500 rounded-full border-0"
+              className="text-base md:text-lg px-8 py-7 transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-gray-500/20 relative overflow-hidden group bg-gradient-to-r from-gray-900 to-gray-700 rounded-full border-0"
             >
               <Link href="/products" className="flex items-center">
                 <ShoppingCart className="w-5 h-5 mr-2" />
                 <span className="relative z-10">Shop Now</span>
-                <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-red-500 to-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500"></span>
+                <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-gray-700 to-gray-900 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500"></span>
               </Link>
             </Button>
 
@@ -134,14 +157,22 @@ export default function HeroSection() {
                   viewBox="0 0 24 24"
                   stroke="currentColor"
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M14 5l7 7m0 0l-7 7m7-7H3"
+                  />
                 </svg>
               </Link>
             </Button>
           </div>
 
           {/* Enhanced Social Proof */}
-          <div className="mt-16 flex flex-col md:flex-row md:items-center md:space-x-8 space-y-6 md:space-y-0 animate-fadeInUp" style={{ animationDelay: "0.6s" }}>
+          <div
+            className="mt-16 flex flex-col md:flex-row md:items-center md:space-x-8 space-y-6 md:space-y-0 animate-fadeInUp"
+            style={{ animationDelay: "0.6s" }}
+          >
             <div className="flex items-center">
               <div className="flex -space-x-4">
                 {[1, 2, 3, 4, 5].map((i) => (
@@ -162,14 +193,18 @@ export default function HeroSection() {
               </div>
               <div className="ml-5">
                 <div className="text-yellow-400 flex text-2xl">{"★★★★★"}</div>
-                <p className="text-sm text-gray-300">Trusted by 10,000+ happy customers</p>
+                <p className="text-sm text-gray-300">
+                  Trusted by 10,000+ happy customers
+                </p>
               </div>
             </div>
 
             <div className="flex items-center bg-white/10 backdrop-blur-sm px-6 py-3 rounded-xl border border-white/10 shadow-lg">
               <div className="mr-4 text-2xl animate-pulse">🏆</div>
               <div>
-                <p className="text-xs text-gray-300 uppercase tracking-wide">BESTSELLER</p>
+                <p className="text-xs text-gray-300 uppercase tracking-wide">
+                  BESTSELLER
+                </p>
                 <p className="text-sm font-semibold">2025 Collection</p>
               </div>
             </div>
@@ -183,14 +218,16 @@ export default function HeroSection() {
         className="absolute bottom-14 left-1/2 transform -translate-x-1/2 flex flex-col items-center text-white animate-bounce cursor-pointer z-10 group"
         style={{ animationDuration: "2s" }}
       >
-        <span className="text-sm mb-2 opacity-80 group-hover:opacity-100 transition-opacity">Scroll</span>
+        <span className="text-sm mb-2 opacity-80 group-hover:opacity-100 transition-opacity">
+          Scroll
+        </span>
         <div className="h-10 w-10 rounded-full border border-white/30 flex items-center justify-center group-hover:border-white/60 transition-all">
           <ChevronDown className="h-6 w-6" />
         </div>
       </button>
 
       {/* Bottom Gradient */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background to-transparent"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-gray-900 to-transparent"></div>
     </section>
-  )
+  );
 }

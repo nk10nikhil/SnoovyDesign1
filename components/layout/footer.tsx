@@ -30,7 +30,7 @@ export default function Footer() {
               <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-red-500 rounded-full flex items-center justify-center mr-3 shadow-lg shadow-blue-500/20">
                 <ShoppingBag className="h-6 w-6 text-white" />
               </div>
-              <span className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-red-400">
+              <span className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-fuchsia-500">
                 Snoovy
               </span>
             </div>
@@ -197,7 +197,7 @@ export default function Footer() {
           style={{ animationDelay: "0.5s" }}
         >
           <div className="max-w-3xl mx-auto text-center">
-            <h3 className="text-2xl font-semibold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-red-400">
+            <h3 className="text-2xl font-semibold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-fuchsia-500">
               Subscribe to Our Newsletter
             </h3>
             <p className="text-gray-300 mb-8 max-w-xl mx-auto">
